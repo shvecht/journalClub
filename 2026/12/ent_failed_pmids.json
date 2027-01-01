@@ -1,0 +1,11 @@
+{
+  "target_month": "2026-12",
+  "failed_pmids": [],
+  "filtered_out_pmids": [
+    {
+      "pmid": "43146429",
+      "publication_date": "2027-Jan",
+      "publication_month": "2027-01"
+    }
+  ]
+}
